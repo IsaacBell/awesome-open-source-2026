@@ -43,6 +43,7 @@
 ### Inference & Model Serving
 
 - [LiteLLM](https://github.com/BerriAI/litellm) - Fast AI gateway with a Rust core; calls 100+ LLM APIs in OpenAI format with cost tracking, guardrails, and load balancing.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway in Go (Kratos) and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 - [vLLM](https://github.com/vllm-project/vllm) - High-throughput inference and serving engine for LLMs.
 - [SGLang](https://github.com/sgl-project/sglang) - Fast serving framework for LLMs and multi-modal models.
 - [Ollama](https://github.com/ollama/ollama) - Run open-source LLMs locally with a simple CLI and API.
